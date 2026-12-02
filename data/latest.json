@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T00:53:26.335417Z",
+  "generated_at": "2026-12-02T00:48:13.039605Z",
   "targets": [
     {
       "id": "dockerhub_ros2_desktop_vnc",
       "registry": "dockerhub",
       "scope": "repository",
       "name": "tiryoh/ros2-desktop-vnc",
-      "total_downloads": 216829,
-      "weekly_downloads": 5816,
-      "monthly_downloads": 29900,
+      "total_downloads": 218666,
+      "weekly_downloads": 6862,
+      "monthly_downloads": 30743,
       "status": "ok",
       "methods": {
         "total_downloads": "dockerhub_repository_api",
@@ -22,9 +22,9 @@
       "registry": "ghcr",
       "scope": "package",
       "name": "ghcr.io/tiryoh/ros2-desktop-vnc",
-      "total_downloads": 23876,
-      "weekly_downloads": 2818,
-      "monthly_downloads": 3638,
+      "total_downloads": 23924,
+      "weekly_downloads": 2821,
+      "monthly_downloads": 3680,
       "status": "ok",
       "methods": {
         "total_downloads": "ghcr_package_page_scrape",
